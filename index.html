@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNSGU | CampusConnect</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <div class="logo-icon">V</div>
+        <div>
+            <h2>VNSGU</h2>
+            <small>CampusConnect Portal</small>
+        </div>
+    </div>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+
+    <nav id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#departments">Departments</a>
+        <a href="#courses">Courses</a>
+        <a href="#faculty">Faculty</a>
+        <a href="#events">Events</a>
+    </nav>
+    <a href="#contact" class="nav-btn">Contact Us</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">WELCOME TO VNSGU</span>
+        <h1>Learn Today.<br><span>Lead Tomorrow.</span></h1>
+        <p>
+            Explore academic opportunities, discover departments,
+            connect with faculty and stay updated with campus events.
+        </p>
+        <a href="#departments" class="primary-btn">Explore Departments →</a>
+        <a href="#about" class="secondary-btn">Discover More</a>
+    </div>
+    <div class="hero-card">
+        <div class="hero-symbol">🎓</div>
+        <h2>Your Future Starts Here</h2>
+        <p>Knowledge • Innovation • Excellence</p>
+    </div>
+</section>
+
+<section class="stats">
+    <div><h2>50+</h2><p>Departments & Centres*</p></div>
+    <div><h2>100+</h2><p>Academic Programs*</p></div>
+    <div><h2>500+</h2><p>Faculty & Staff*</p></div>
+    <div><h2>1000+</h2><p>Students*</p></div>
+</section>
+<p class="demo-note">*Illustrative figures for this frontend demonstration, not verified university statistics.</p>
+
+<section class="section" id="about">
+    <div class="section-heading">
+        <span>ABOUT UNIVERSITY</span>
+        <h2>Discover VNSGU</h2>
+        <p>Education, opportunities and a brighter future.</p>
+    </div>
+    <div class="about-card">
+        <div class="about-icon">🏛️</div>
+        <div>
+            <h3>Veer Narmad South Gujarat University</h3>
+            <p>
+                Located in Surat, Gujarat, VNSGU is a university
+                providing opportunities for higher education,
+                academic learning and student development.
+            </p>
+            <p class="muted">This demonstration portal presents sample academic information and interactive frontend features.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section alternate" id="departments">
+    <div class="section-heading">
+        <span>ACADEMICS</span>
+        <h2>Explore Departments</h2>
+        <p>Discover different areas of academic learning.</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="departmentSearch"
+        placeholder="Search departments...">
+    </div>
+
+    <div class="card-grid" id="departmentList">
+        <div class="info-card department">
+            <div class="card-icon">💻</div>
+            <h3>Computer Science</h3>
+            <p>Programming, software development and technology.</p>
+            <button class="details-btn" data-title="Computer Science"
+            data-info="Explore programming, databases, software development and emerging technologies.">View Details →</button>
+        </div>
+
+        <div class="info-card department">
+            <div class="card-icon">🔬</div>
+            <h3>Science</h3>
+            <p>Discover scientific concepts and research.</p>
+            <button class="details-btn" data-title="Science"
+            data-info="Explore scientific learning, experiments and research-based education.">View Details →</button>
+        </div>
+
+        <div class="info-card department">
+            <div class="card-icon">📊</div>
+            <h3>Commerce</h3>
+            <p>Business, accounting and financial studies.</p>
+            <button class="details-btn" data-title="Commerce"
+            data-info="Learn about accounting, business management, finance and commerce.">View Details →</button>
+        </div>
+
+        <div class="info-card department">
+            <div class="card-icon">📚</div>
+            <h3>Arts</h3>
+            <p>Languages, literature and humanities.</p>
+            <button class="details-btn" data-title="Arts"
+            data-info="Explore languages, literature, humanities and social studies.">View Details →</button>
+        </div>
+
+        <div class="info-card department">
+            <div class="card-icon">⚖️</div>
+            <h3>Law</h3>
+            <p>Legal education and understanding of law.</p>
+            <button class="details-btn" data-title="Law"
+            data-info="Explore legal studies, the justice system and related academic subjects.">View Details →</button>
+        </div>
+
+        <div class="info-card department">
+            <div class="card-icon">🎨</div>
+            <h3>Management</h3>
+            <p>Leadership, business and management skills.</p>
+            <button class="details-btn" data-title="Management"
+            data-info="Explore management, leadership, business strategy and organizational skills.">View Details →</button>
+        </div>
+    </div>
+    <p class="demo-note">Department cards are illustrative categories for the project.</p>
+</section>
+
+<section class="section" id="courses">
+    <div class="section-heading">
+        <span>LEARNING PROGRAMS</span>
+        <h2>Popular Courses</h2>
+        <p>Explore sample academic programs.</p>
+    </div>
+
+    <div class="card-grid">
+        <div class="info-card course">
+            <span class="course-label">UNDERGRADUATE</span>
+            <h3>Bachelor of Computer Science</h3>
+            <p>Programming, web development and computing fundamentals.</p>
+            <p class="duration">🎓 Degree Program</p>
+        </div>
+        <div class="info-card course">
+            <span class="course-label">UNDERGRADUATE</span>
+            <h3>Bachelor of Commerce</h3>
+            <p>Accounting, business and financial knowledge.</p>
+            <p class="duration">🎓 Degree Program</p>
+        </div>
+        <div class="info-card course">
+            <span class="course-label">POSTGRADUATE</span>
+            <h3>Master of Science</h3>
+            <p>Advanced scientific study and research.</p>
+            <p class="duration">🎓 Master's Program</p>
+        </div>
+    </div>
+</section>
+
+<section class="section alternate" id="faculty">
+    <div class="section-heading">
+        <span>OUR EDUCATORS</span>
+        <h2>Faculty Information</h2>
+        <p>Meet our sample faculty profiles.</p>
+    </div>
+
+    <div class="card-grid">
+        <div class="info-card faculty-card">
+            <div class="avatar">👨‍🏫</div>
+            <h3>Dr. Rahul Shah</h3>
+            <p>Computer Science</p>
+            <small>Sample Profile</small>
+        </div>
+        <div class="info-card faculty-card">
+            <div class="avatar">👩‍🏫</div>
+            <h3>Dr. Priya Patel</h3>
+            <p>Science</p>
+            <small>Sample Profile</small>
+        </div>
+        <div class="info-card faculty-card">
+            <div class="avatar">👨‍🏫</div>
+            <h3>Prof. Amit Desai</h3>
+            <p>Commerce</p>
+            <small>Sample Profile</small>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="events">
+    <div class="section-heading">
+        <span>CAMPUS LIFE</span>
+        <h2>Upcoming Events</h2>
+        <p>Explore sample campus activities.</p>
+    </div>
+
+    <div class="events-list">
+        <div class="event">
+            <div class="event-date">20<br><small>JAN</small></div>
+            <div><h3>Annual Cultural Fest</h3><p>Music, dance and student activities</p></div>
+            <span class="event-tag">Cultural</span>
+        </div>
+        <div class="event">
+            <div class="event-date">25<br><small>JAN</small></div>
+            <div><h3>Technology Workshop</h3><p>Learning new technologies and skills</p></div>
+            <span class="event-tag">Workshop</span>
+        </div>
+        <div class="event">
+            <div class="event-date">02<br><small>FEB</small></div>
+            <div><h3>Sports Day</h3><p>Sports and outdoor activities</p></div>
+            <span class="event-tag">Sports</span>
+        </div>
+    </div>
+    <p class="demo-note">Sample event dates; not official university announcements.</p>
+</section>
+
+<section class="contact-section" id="contact">
+    <div class="section-heading">
+        <span>GET IN TOUCH</span>
+        <h2>Have a Question?</h2>
+        <p>Send us your enquiry using the form below.</p>
+    </div>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <select id="subject" required>
+            <option value="">Select Enquiry Type</option>
+            <option>Admission</option>
+            <option>Courses</option>
+            <option>Departments</option>
+            <option>Other</option>
+        </select>
+        <textarea id="message" placeholder="Write your message..." required></textarea>
+        <button type="submit" class="primary-btn">Submit Enquiry →</button>
+        <p id="formMessage"></p>
+    </form>
+</section>
+
+<footer>
+    <div class="logo footer-logo">
+        <div class="logo-icon">V</div>
+        <div><h2>VNSGU</h2><small>CampusConnect Portal</small></div>
+    </div>
+    <p>Student Project | College Management Frontend</p>
+    <p>© 2026 CampusConnect. Created for educational purposes.</p>
+</footer>
+
+<div class="modal" id="detailsModal">
+    <div class="modal-content">
+        <button class="close-btn" id="closeModal">✕</button>
+        <h2 id="modalTitle"></h2>
+        <p id="modalInfo"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
